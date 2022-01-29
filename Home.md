@@ -2,13 +2,12 @@
 * C# , JS , Angular
 ***
 
-
 Prueba teórica:
 
 1. Está recibiendo dos flujos de datos de dos sensores de temperatura (2 observables que devuelven números enteros), ¿qué operador de RxJS utilizaría para recibir estos dos datos en la misma suscripción?
-
+> * OPERADORES DE COMBINACION **merge** recibo 2 oservables y los muestra en un solo resultado
 2. Si tiene dos llamadas al servidor y la segunda llamada depende de la primera, ¿cómo manejaría con RxJS esta secuencia de llamadas?
-
+> * Con Observables
 3. Tengo en un servidor un archivo de texto que está en minúscula y ocupa 2GB en el disco duro, pero le solicitan que todo el archivo debe ser pasado a mayúsculas, ¿cómo lo haría? Codigo 
 > * Linux : `echo $dept | awk '{print toupper()}' >> depts`
 
