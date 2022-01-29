@@ -11,7 +11,7 @@ Prueba teórica:
 
 3. Tengo en un servidor un archivo de texto que está en minúscula y ocupa 2GB en el disco duro, pero le solicitan que todo el archivo debe ser pasado a mayúsculas, ¿cómo lo haría? Codigo
 
-![](https://i.postimg.cc/PqWY9cfF/Capture.png)
+![](https://i.postimg.cc/vTtnT2SS/Capture.png)
 
 4. Tiene un arreglo de strings los cuales deben ser filtrados por su longitud mayor a dos y a la vez convertidos a un array de enteros con la longitud de cada string, ¿cómo lo haría? Ejemplo de entrada y salida: [“hola”, “mundo”, “es”, “una”, “prueba”] => [4, 5, 3, 6]
 
