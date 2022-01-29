@@ -1,3 +1,3 @@
 # **Utilizacion de base de datos first code**
 
-![](https://postimg.cc/PP58YFHS)
+![](https://i.postimg.cc/X7wcMTz6/Global.png)
