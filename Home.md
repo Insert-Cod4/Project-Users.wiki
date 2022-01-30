@@ -1,12 +1,12 @@
 ## Projecto Presentacion
 * C# , JS , Angular
 ***
-
+## Prueba Practica:
 
 **## [Prueba de la Aplicacion (CLICK)](https://www.youtube.com/watch?v=xh7mD0MuWCM)** 
 
 
-Prueba teórica:
+## Prueba teórica:
 
 1. Está recibiendo dos flujos de datos de dos sensores de temperatura (2 observables que devuelven números enteros), ¿qué operador de RxJS utilizaría para recibir estos dos datos en la misma suscripción?
 > * OPERADORES DE COMBINACION **merge** recibo 2 oservables y los muestra en un solo resultado
